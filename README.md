@@ -13,6 +13,10 @@
   <img src="docs/screenshots/title.png" width="900" alt="Title screen">
 </p>
 
+<p align="center">
+  <img src="docs/preview.gif" width="900" alt="Gameplay: mountain, desert, snow and jungle tracks">
+</p>
+
 <br>
 
 ## Installation
